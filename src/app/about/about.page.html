@@ -22,5 +22,12 @@
       <p>Matus, AP5PM, 2026</p>
     </ion-card-content>
   </ion-card>
+
+  <ion-card>
+    <ion-card-content>
+      <p>Logged in as {{ auth.user()?.email }}</p>
+      <ion-button expand="block" fill="outline" (click)="auth.logout()">Log out</ion-button>
+    </ion-card-content>
+  </ion-card>
   
 </ion-content>
