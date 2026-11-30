@@ -1,7 +1,6 @@
 export interface RoundInfo {
     id: string;
     title: string;
-    path: string;
 }
 
 export interface Round {

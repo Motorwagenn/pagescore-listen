@@ -1,6 +1,4 @@
-import { Component, inject, OnInit } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
+import { Component, inject } from '@angular/core';
 import { IonContent, IonHeader, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, IonButton } from '@ionic/angular';
 import { FirebaseAuthService } from '../services/firebase-auth.service';
 
@@ -8,12 +6,8 @@ import { FirebaseAuthService } from '../services/firebase-auth.service';
   selector: 'app-about',
   templateUrl: './about.page.html',
   styleUrls: ['./about.page.scss'],
-  imports: [IonContent, IonHeader, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, CommonModule, FormsModule, IonButton],
+  imports: [IonContent, IonHeader, IonTitle, IonToolbar, IonCard, IonCardHeader, IonCardTitle, IonCardSubtitle, IonCardContent, IonButton],
 })
-export class AboutPage implements OnInit {
+export class AboutPage {
   readonly auth = inject(FirebaseAuthService);
-
-  constructor() {}
-
-  ngOnInit() {}
 }

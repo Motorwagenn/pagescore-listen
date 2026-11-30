@@ -1,6 +1,4 @@
 import { Component, inject, input, OnInit, signal } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
 import { IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonBackButton, IonList, IonListHeader, IonItem, IonLabel, IonButton, IonIcon, IonSegment, IonSegmentButton } from '@ionic/angular';
 import { Clip, Round } from '../models/rounds';
 import { RoundService } from '../services/round.service';
@@ -12,7 +10,7 @@ import { RatingService } from '../services/rating.service';
   selector: 'app-round-detail',
   templateUrl: './round-detail.page.html',
   styleUrls: ['./round-detail.page.scss'],
-  imports: [IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule, IonButtons, IonBackButton, IonList, IonListHeader, IonItem, IonLabel, IonButton, IonIcon, IonSegment, IonSegmentButton],
+  imports: [IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonBackButton, IonList, IonListHeader, IonItem, IonLabel, IonButton, IonIcon, IonSegment, IonSegmentButton],
 })
 export class RoundDetailPage implements OnInit {
   readonly id = input.required<string>();
