@@ -1,0 +1,43 @@
+{
+ "id": "fantasy",
+ "title": "Round 7: fantasy (warm)",
+ "moods": [
+  {
+   "mood": "warm",
+   "clips": [
+    {
+     "n": 1,
+     "file": "clips/1.ogg"
+    },
+    {
+     "n": 2,
+     "file": "clips/2.ogg"
+    },
+    {
+     "n": 3,
+     "file": "clips/3.ogg"
+    },
+    {
+     "n": 4,
+     "file": "clips/4.ogg"
+    },
+    {
+     "n": 5,
+     "file": "clips/5.ogg"
+    },
+    {
+     "n": 6,
+     "file": "clips/6.ogg"
+    },
+    {
+     "n": 7,
+     "file": "clips/7.ogg"
+    },
+    {
+     "n": 8,
+     "file": "clips/8.ogg"
+    }
+   ]
+  }
+ ]
+}

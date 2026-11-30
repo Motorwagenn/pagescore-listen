@@ -1,0 +1,154 @@
+{
+ "id": "futuristic",
+ "title": "Round 7: sci-fi (calm, playful, mystery, triumphant)",
+ "moods": [
+  {
+   "mood": "calm",
+   "clips": [
+    {
+     "n": 1,
+     "file": "clips/1.ogg"
+    },
+    {
+     "n": 2,
+     "file": "clips/2.ogg"
+    },
+    {
+     "n": 3,
+     "file": "clips/3.ogg"
+    },
+    {
+     "n": 4,
+     "file": "clips/4.ogg"
+    },
+    {
+     "n": 5,
+     "file": "clips/5.ogg"
+    },
+    {
+     "n": 6,
+     "file": "clips/6.ogg"
+    },
+    {
+     "n": 7,
+     "file": "clips/7.ogg"
+    },
+    {
+     "n": 8,
+     "file": "clips/8.ogg"
+    }
+   ]
+  },
+  {
+   "mood": "playful",
+   "clips": [
+    {
+     "n": 9,
+     "file": "clips/9.ogg"
+    },
+    {
+     "n": 10,
+     "file": "clips/10.ogg"
+    },
+    {
+     "n": 11,
+     "file": "clips/11.ogg"
+    },
+    {
+     "n": 12,
+     "file": "clips/12.ogg"
+    },
+    {
+     "n": 13,
+     "file": "clips/13.ogg"
+    },
+    {
+     "n": 14,
+     "file": "clips/14.ogg"
+    },
+    {
+     "n": 15,
+     "file": "clips/15.ogg"
+    },
+    {
+     "n": 16,
+     "file": "clips/16.ogg"
+    }
+   ]
+  },
+  {
+   "mood": "mystery",
+   "clips": [
+    {
+     "n": 17,
+     "file": "clips/17.ogg"
+    },
+    {
+     "n": 18,
+     "file": "clips/18.ogg"
+    },
+    {
+     "n": 19,
+     "file": "clips/19.ogg"
+    },
+    {
+     "n": 20,
+     "file": "clips/20.ogg"
+    },
+    {
+     "n": 21,
+     "file": "clips/21.ogg"
+    },
+    {
+     "n": 22,
+     "file": "clips/22.ogg"
+    },
+    {
+     "n": 23,
+     "file": "clips/23.ogg"
+    },
+    {
+     "n": 24,
+     "file": "clips/24.ogg"
+    }
+   ]
+  },
+  {
+   "mood": "triumphant",
+   "clips": [
+    {
+     "n": 25,
+     "file": "clips/25.ogg"
+    },
+    {
+     "n": 26,
+     "file": "clips/26.ogg"
+    },
+    {
+     "n": 27,
+     "file": "clips/27.ogg"
+    },
+    {
+     "n": 28,
+     "file": "clips/28.ogg"
+    },
+    {
+     "n": 29,
+     "file": "clips/29.ogg"
+    },
+    {
+     "n": 30,
+     "file": "clips/30.ogg"
+    },
+    {
+     "n": 31,
+     "file": "clips/31.ogg"
+    },
+    {
+     "n": 32,
+     "file": "clips/32.ogg"
+    }
+   ]
+  }
+ ]
+}
