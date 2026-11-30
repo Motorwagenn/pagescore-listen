@@ -1,10 +1,10 @@
-import { Component, inject, OnInit, signal } from '@angular/core';
+import type { OnInit } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { IonContent, IonHeader, IonTitle, IonToolbar, IonList, IonLabel, IonItem } from '@ionic/angular';
 
-import { RoundInfo } from '../models/rounds';
+import type { RoundInfo } from '../models/rounds';
 import { RoundService } from '../services/round.service';
-
-import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-rounds',
@@ -16,6 +16,7 @@ export class RoundsPage implements OnInit {
   private readonly roundService = inject(RoundService);
   readonly rounds = signal<RoundInfo[]>([]);
 
-  async ngOnInit() {
-  this.rounds.set(await this.roundService.getRounds())  }
+  async ngOnInit(): Promise<void> {
+    this.rounds.set(await this.roundService.getRounds());
+  }
 }

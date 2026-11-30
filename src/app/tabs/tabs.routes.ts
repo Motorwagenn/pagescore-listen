@@ -7,8 +7,7 @@ export const routes: Routes = [
     path: 'tabs',
     component: TabsPage,
     children: [
-
-        {
+      {
         path: 'rounds',
         loadComponent: () => import('../rounds/rounds.page').then((m) => m.RoundsPage),
       },

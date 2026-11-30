@@ -1,7 +1,8 @@
-import { TestBed } from '@angular/core/testing';
-import { RoundService } from './round.service';
-import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
 import { provideHttpClient } from '@angular/common/http';
+import { HttpTestingController, provideHttpClientTesting } from '@angular/common/http/testing';
+import { TestBed } from '@angular/core/testing';
+
+import { RoundService } from './round.service';
 
 describe('RoundService', () => {
   let service: RoundService;
@@ -19,8 +20,9 @@ describe('RoundService', () => {
   });
 
   it('builds clip URLs on raw.githubusercontent.com', () => {
-    expect(service.clipUrl('general', 'clips/1.ogg'))
-    .toBe('https://raw.githubusercontent.com/Motorwagenn/pagescore-listen/main/rounds/general/clips/1.ogg');
+    expect(service.clipUrl('general', 'clips/1.ogg')).toBe(
+      'https://raw.githubusercontent.com/Motorwagenn/pagescore-listen/main/rounds/general/clips/1.ogg',
+    );
   });
 
   it('loads the round list through the GitHub REST API', async () => {

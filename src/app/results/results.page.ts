@@ -1,5 +1,6 @@
 import { Component, inject } from '@angular/core';
 import { IonContent, IonHeader, IonList, IonTitle, IonToolbar, IonItem, IonLabel } from '@ionic/angular';
+
 import { RatingService } from '../services/rating.service';
 
 @Component({

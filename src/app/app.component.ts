@@ -1,16 +1,35 @@
 import { Component, inject, signal } from '@angular/core';
-import { IonApp, IonRouterOutlet, IonButton, IonContent, IonHeader, IonInput, IonSpinner, IonTitle, IonToolbar } from '@ionic/angular';
 import { FormsModule, type NgForm } from '@angular/forms';
-
+import {
+  IonApp,
+  IonRouterOutlet,
+  IonButton,
+  IonContent,
+  IonHeader,
+  IonInput,
+  IonSpinner,
+  IonTitle,
+  IonToolbar,
+} from '@ionic/angular';
 import { FirebaseError } from 'firebase/app';
+
 import { FirebaseAuthService } from './services/firebase-auth.service';
-
-
 
 @Component({
   selector: 'app-root',
   templateUrl: 'app.component.html',
-  imports: [IonApp, IonRouterOutlet, IonButton, IonContent, IonHeader, IonInput, IonSpinner, IonTitle, IonToolbar, FormsModule],
+  imports: [
+    IonApp,
+    IonRouterOutlet,
+    IonButton,
+    IonContent,
+    IonHeader,
+    IonInput,
+    IonSpinner,
+    IonTitle,
+    IonToolbar,
+    FormsModule,
+  ],
 })
 export class AppComponent {
   readonly auth = inject(FirebaseAuthService);
@@ -32,9 +51,9 @@ export class AppComponent {
       return;
     }
 
-    await this.run(() => this.registering
-      ? this.auth.register(email, this.password)
-      : this.auth.login(email, this.password));
+    await this.run(() =>
+      this.registering ? this.auth.register(email, this.password) : this.auth.login(email, this.password),
+    );
   }
 
   private async run(action: () => Promise<void>): Promise<void> {
